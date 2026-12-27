@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advice generator app</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope&display=swap" rel="stylesheet">
+    <script defer src="./script.js"></script>
+</head>
+<body>
+    <main class="main">
+        <div class="box">
+            <p class="advice-number">ADVICE #<span id="num"></span></p>
+            <p class="advice-main"><span class="quotes-icon">"</span><span class="advice" id="advice-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, iusto ipsam, quia veniam inventore</span><span class="quotes-icon">"</span></p>
+            
+            <picture>
+                <source srcset="./images/pattern-divider-desktop.svg" media="(width >= 600px)"/>
+                <img src="./images/pattern-divider-mobile.svg" alt="pattern-divider-mobile" class="divider" >
+            </picture>
+            
+            
+            <button class="btn-dice" id="btn-dice"><img src="./images/icon-dice.svg" alt=""></button>
+        </div>
+    </main>
+    
+
+
+    
+</body>
+</html>
